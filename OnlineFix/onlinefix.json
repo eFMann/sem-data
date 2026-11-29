@@ -1,6 +1,6 @@
 {
   "name": "onlinefix",
-  "lastChecked": "2026-11-28T14:51:09Z",
+  "lastChecked": "2026-11-29T14:51:45Z",
   "games": [
     {
       "title": "Safari-TV",
@@ -987,8 +987,7 @@
     },
     {
       "title": "PEAK",
-      "platform": "Microsoft Store",
-      "appId": "3527290"
+      "platform": "Microsoft Store"
     },
     {
       "title": "Undercover Fools",
