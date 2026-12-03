@@ -1,7 +1,11 @@
 {
   "name": "onlinefix",
-  "lastChecked": "2026-12-02T00:47:00Z",
+  "lastChecked": "2026-12-03T05:58:58Z",
   "games": [
+    {
+      "title": "Hela of Mice and Magic",
+      "platform": "Steam + Epic"
+    },
     {
       "title": "Worst Class Ever",
       "platform": "Steam",
@@ -7555,6 +7559,11 @@
       "title": "Left 4 Dead 2",
       "platform": "Steam",
       "appId": "550"
+    },
+    {
+      "title": "One More Lawn",
+      "platform": "Steam",
+      "appId": "5378110"
     },
     {
       "title": "PC Store Together",
