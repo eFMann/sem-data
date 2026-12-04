@@ -1,7 +1,12 @@
 {
   "name": "onlinefix",
-  "lastChecked": "2026-12-03T05:58:58Z",
+  "lastChecked": "2026-12-04T06:40:46Z",
   "games": [
+    {
+      "title": "Cyberpunk 2077",
+      "platform": "Steam",
+      "appId": "1091500"
+    },
     {
       "title": "Hela of Mice and Magic",
       "platform": "Steam + Epic"
