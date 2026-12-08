@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-07T20:37:38Z",
+  "lastChecked": "2026-12-08T19:25:58Z",
   "games": [
     {
       "name": "007 First Light",
@@ -167,7 +167,9 @@
     {
       "name": "Battlefield 1",
       "appId": "1238840",
-      "status": "active"
+      "status": "removed",
+      "removalRef": "https://steamdb.info/depot/1238841/history/?changeid=M:6522350665639726079",
+      "removalDate": "2026-12-07"
     },
     {
       "name": "Battlefield 2042",
@@ -182,7 +184,9 @@
     {
       "name": "Battlefield V",
       "appId": "1238810",
-      "status": "active"
+      "status": "removed",
+      "removalRef": "https://steamdb.info/depot/1238811/history/?changeid=M:8329665566296836139",
+      "removalDate": "2026-12-07"
     },
     {
       "name": "Battlezone (2017)",
