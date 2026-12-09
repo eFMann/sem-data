@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-08T19:25:58Z",
+  "lastChecked": "2026-12-09T22:12:03Z",
   "games": [
     {
       "name": "007 First Light",
@@ -2054,12 +2054,16 @@
     {
       "name": "Star Wars Battlefront (2015)",
       "appId": "1237980",
-      "status": "active"
+      "status": "removed",
+      "removalRef": "https://steamdb.info/patchnotes/27129066/",
+      "removalDate": "2026-12-09"
     },
     {
       "name": "Star Wars Battlefront II (2017)",
       "appId": "1237950",
-      "status": "active"
+      "status": "removed",
+      "removalRef": "https://steamdb.info/depot/1237951/history/?changeid=M:8574480168124566044",
+      "removalDate": "2026-12-09"
     },
     {
       "name": "Star Wars Jedi: Fallen Order",
