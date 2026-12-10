@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-09T22:12:03Z",
+  "lastChecked": "2026-12-10T23:51:02Z",
   "games": [
     {
       "name": "007 First Light",
@@ -179,7 +179,8 @@
     {
       "name": "Battlefield Hardline",
       "appId": "1238880",
-      "status": "active"
+      "status": "removed",
+      "removalDate": "2026-12-10"
     },
     {
       "name": "Battlefield V",
@@ -920,6 +921,11 @@
     {
       "name": "Football Manager 26",
       "appId": "3551340",
+      "status": "active"
+    },
+    {
+      "name": "Football Manager 27",
+      "appId": "4530370",
       "status": "active"
     },
     {
