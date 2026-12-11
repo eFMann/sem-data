@@ -1,6 +1,6 @@
 {
   "name": "onlinefix",
-  "lastChecked": "2026-12-10T21:44:19Z",
+  "lastChecked": "2026-12-11T22:45:32Z",
   "games": [
     {
       "title": "Cyberpunk 2077",
@@ -7564,6 +7564,11 @@
       "title": "Left 4 Dead 2",
       "platform": "Steam",
       "appId": "550"
+    },
+    {
+      "title": "How They Built the Pyramids",
+      "platform": "Steam",
+      "appId": "5458210"
     },
     {
       "title": "SHRED A BILLION",
