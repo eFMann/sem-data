@@ -1,12 +1,7 @@
 {
   "name": "onlinefix",
-  "lastChecked": "2026-12-13T20:42:43Z",
+  "lastChecked": "2026-12-14T23:55:09Z",
   "games": [
-    {
-      "title": "Cyberpunk 2077",
-      "platform": "Steam",
-      "appId": "1091500"
-    },
     {
       "title": "Hela of Mice and Magic",
       "platform": "Steam + Epic"
@@ -7564,6 +7559,11 @@
       "title": "Left 4 Dead 2",
       "platform": "Steam",
       "appId": "550"
+    },
+    {
+      "title": "Meltdown Crew",
+      "platform": "Steam",
+      "appId": "4824220"
     },
     {
       "title": "How They Built the Pyramids",
