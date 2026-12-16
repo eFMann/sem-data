@@ -1,7 +1,12 @@
 {
   "name": "onlinefix",
-  "lastChecked": "2026-12-14T23:55:09Z",
+  "lastChecked": "2026-12-16T01:52:41Z",
   "games": [
+    {
+      "title": "Guns of Eschaton",
+      "platform": "Steam",
+      "appId": "3734220"
+    },
     {
       "title": "Hela of Mice and Magic",
       "platform": "Steam + Epic"
