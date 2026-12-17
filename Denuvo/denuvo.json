@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-16T17:53:15Z",
+  "lastChecked": "2026-12-17T14:04:52Z",
   "games": [
     {
       "name": "007 First Light",
@@ -1339,7 +1339,8 @@
     {
       "name": "Marvel's Midnight Suns",
       "appId": "368260",
-      "status": "active"
+      "status": "removed",
+      "removalDate": "2026-12-16"
     },
     {
       "name": "Mass Effect Legendary Edition",
@@ -2102,7 +2103,9 @@
     {
       "name": "Star Wars: Squadrons",
       "appId": "1222730",
-      "status": "active"
+      "status": "removed",
+      "removalRef": "https://www.epicgames.com/store/en-US/product/star-wars-squadrons/x-wing-glider-faq",
+      "removalDate": "2026-12-17"
     },
     {
       "name": "Starlink: Battle for Atlas",
