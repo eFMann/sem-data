@@ -1,6 +1,6 @@
 {
   "name": "onlinefix",
-  "lastChecked": "2026-12-18T11:54:25Z",
+  "lastChecked": "2026-12-19T11:20:57Z",
   "games": [
     {
       "title": "Guns of Eschaton",
@@ -7569,6 +7569,11 @@
       "title": "Left 4 Dead 2",
       "platform": "Steam",
       "appId": "550"
+    },
+    {
+      "title": "Defilade",
+      "platform": "Steam",
+      "appId": "5246700"
     },
     {
       "title": "Meltdown Crew",
