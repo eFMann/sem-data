@@ -1,6 +1,6 @@
 {
   "name": "onlinefix",
-  "lastChecked": "2026-12-22T13:16:53Z",
+  "lastChecked": "2026-12-23T13:00:35Z",
   "games": [
     {
       "title": "Guns of Eschaton",
@@ -8247,7 +8247,8 @@
     },
     {
       "title": "ICARUS",
-      "platform": "Steam"
+      "platform": "Steam",
+      "appId": "1149460"
     },
     {
       "title": "Roots of Pacha",
